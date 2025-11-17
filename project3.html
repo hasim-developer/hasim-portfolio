@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Tracking app</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #000000 0%, #009bca 100%);
+        }
+        .project-image {
+            transition: all 0.3s ease;
+        }
+        .project-image:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="gradient-bg min-h-screen font-sans text-white">
+    <div class="container mx-auto px-4 py-12">
+        <!-- Header -->
+        <header class="text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Glassy Login UI</h1>
+            <p class="text-xl opacity-90 max-w-2xl mx-auto">A modern, elegant login interface with frosted glass effect designed in Figma</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="flex flex-col lg:flex-row gap-12 items-center justify-center">
+            <!-- Project Image -->
+            <div class="glass-card p-2 w-full max-w-xl">
+                <img src="screenshot3.png" 
+                     alt="Fitness Tracking App Preview" 
+                     class="project-image w-full h-auto rounded-xl">
+            </div>
+
+            <!-- Project Details -->
+            <div class="glass-card p-8 w-full max-w-xl">
+                <div class="mb-8">
+                    <h2 class="text-2xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-info-circle mr-3"></i> Project Details
+                    </h2>
+                    <p class="opacity-90 leading-relaxed">
+                        Crafted a health and fitness tracking app that combines productivity tools with wellness features. Focused on user-centric design, offering personalized workout plans, progress tracking, and habit formation tools.
+                    </p>
+                </div>
+
+                <div class="mb-8">
+                    <h2 class="text-2xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-palette mr-3"></i> Design Features
+                    </h2>
+                    <ul class="space-y-3 opacity-90">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-300 mt-1 mr-2"></i>
+                            <span>End-to-end UI/UX workflow from research to wireframes</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-300 mt-1 mr-2"></i>
+                            <span>Engaging interface for both beginners and advanced users</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-300 mt-1 mr-2"></i>
+                            <span>Designed for cross-platform use (mobile-first approach)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-300 mt-1 mr-2"></i>
+                            <span>Micro-interactions for better UX</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-300 mt-1 mr-2"></i>
+<span>Responsive layout for all devices</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mb-8">
+                    <h2 class="text-2xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-tools mr-3"></i> Tools Used
+                    </h2>
+                    <div class="flex flex-wrap gap-4">
+                        <span class="px-4 py-2 bg-white bg-opacity-10 rounded-full flex items-center">
+                            <i class="fab fa-figma mr-2"></i> Figma
+                        </span>
+                        <span class="px-4 py-2 bg-white bg-opacity-10 rounded-full flex items-center">
+                            <i class="fas fa-paint-brush mr-2"></i> Adobe Color
+                        </span>
+                        <span class="px-4 py-2 bg-white bg-opacity-10 rounded-full flex items-center">
+                            <i class="fas fa-icons mr-2"></i> Font Awesome
+                        </span>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="text-2xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-external-link-alt mr-3"></i> View Project
+                    </h2>
+                    <a href="https://www.figma.com/files/team/1401070341511743287/all-projects"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="inline-block px-6 py-3 bg-white bg-opacity-20 hover:bg-opacity-30 rounded-lg font-medium transition-all duration-300 flex items-center">
+                        <i class="fab fa-figma mr-3"></i> View on Project
+                    </a>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="mt-20 text-center opacity-80 text-sm">
+            <p>© 2025 Mohamed Hasim. All rights reserved.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="https://www.linkedin.com/in/mohamedhasim" class="hover:text-blue-200 transition"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/mohamedhasim" class="hover:text-pink-200 transition"><i class="fab fa-github"></i></a>
+                <a href="https://www.figma.com/files/team/1401070341511743287/all-projects" class="hover:text-purple-200 transition"><i class="fab fa-figma"></i></a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

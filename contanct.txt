@@ -1,0 +1,62 @@
+1. Student Website
+Category: Web Development
+Overview:
+
+Developed a fully responsive student dashboard with real-time data visualization and seamless navigation. Focused on creating a structured UI for academic tracking, enhancing both user engagement and performance analytics.
+
+Highlights:
+
+Built using HTML, CSS, JavaScript (or relevant tech)
+
+Optimized for performance and cross-browser compatibility
+
+Integrated dynamic charts and student activity insights
+
+✅ 2. Glassy Login Page
+Category: UI Design (Figma)
+Overview:
+
+Designed a sleek glassmorphism-inspired login interface using Figma, prioritizing modern aesthetics, usability, and accessibility. Created an adaptive layout that looks clean across both desktop and mobile screens.
+
+Highlights:
+
+Glassmorphism effect with layered transparency and blur
+
+Clean, minimalist layout for intuitive user experience
+
+Fully scalable and design-system ready
+
+✅ 3. Health & Fitness App
+Category: UX Research & Design
+Overview:
+
+Crafted a health and fitness tracking app that combines productivity tools with wellness features. Focused on user-centric design, offering personalized workout plans, progress tracking, and habit formation tools.
+
+Highlights:
+
+End-to-end UI/UX workflow from research to wireframes
+
+Engaging interface for both beginners and advanced users
+
+Designed for cross-platform use (mobile-first approach)
+
+💼 Bonus Tip for You:
+To make this even more appealing to recruiters:
+
+Add technologies/tools used under each (e.g. “Tools: Figma, HTML, CSS, JS”)
+
+Include a call to action like “See full case study” or “View live demo”
+
+Would you like help formatting these into HTML for your portfolio page directly?
+
+
+
+
+Ask ChatGPT
+
+
+Attach
+
+Search
+
+Voice

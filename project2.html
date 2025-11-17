@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glassy Login Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #0f172a;
+      color: #f1f5f9;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #1e293b;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #94a3b8;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+    }
+
+    .section {
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 1rem;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: slideIn 1s forwards;
+    }
+
+    .section:nth-child(1) { animation-delay: 0.3s; }
+    .section:nth-child(2) { animation-delay: 0.6s; }
+    .section:nth-child(3) { animation-delay: 0.9s; }
+    .section:nth-child(4) { animation-delay: 1.2s; }
+
+    @keyframes slideIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      color: #38bdf8;
+    }
+
+    p {
+      line-height: 1.7;
+      color: #cbd5e1;
+    }
+
+    .project-img {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 1rem;
+      margin: 1rem 0;
+      border: 2px solid #1e3a8a;
+    }
+
+    .project-link {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.75rem 1.5rem;
+      background: #1d4ed8;
+      color: white;
+      text-decoration: none;
+      border-radius: 999px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .project-link:hover {
+      background: #2563eb;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .section {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Glassy Login Page With Figma</h1>
+    <p>A quick look at the core parts of the project</p>
+  </header>
+
+  <div class="container">
+    <div class="section">
+      <h2>🔧 Project Title & Purpose</h2>
+      <p>Designed a sleek glassmorphism-inspired login interface using Figma, prioritizing modern aesthetics, usability, and accessibility. Created an adaptive layout that looks clean across both desktop and mobile screens.</p>
+    </div>
+
+    <div class="section">
+      <h2>📷 Project Preview</h2>
+      <img src="screenshot2.png" alt="Login Page Preview" class="project-img" />
+      <a href="https://www.figma.com/files/team/1401070341511743287/all-projects" class="project-link" target="_blank">🔗 View Figma Project</a>
+    </div>
+
+    <div class="section">
+      <h2>📦 Features</h2>
+      <p>- Slide animations<br>- Glassy UI design<br>- Responsive layout<br>- Clean and modern typography</p>
+    </div>
+
+    <div class="section">
+      <h2>🛠️ Technologies Used</h2>
+      <p>Figma, HTML5, CSS3 (no JavaScript), Responsive Design, Font UI Concepts, and Modern Animations.</p>
+    </div>
+  </div>
+
+</body>
+</html>
